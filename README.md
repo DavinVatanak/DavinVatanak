@@ -1,6 +1,6 @@
 ![Davin Vatanak — Full-Stack Developer · React, Next.js, NestJS and PostgreSQL](banner.png)
 
-[![Connect on LinkedIn](linkedin.svg)](https://www.linkedin.com/in/davin-vatanak-a3197b397/)
+[![Connect on LinkedIn](linkedin.svg)](https://www.linkedin.com/in/davin-vatanak)
 [![View repositories](repositories.svg)](https://github.com/DavinVatanak?tab=repositories)
 
 I'm Davin, a full-stack developer in **Phnom Penh, Cambodia**. I study Information and Communication Engineering at the Institute of Technology of Cambodia and expect to graduate in 2027.
